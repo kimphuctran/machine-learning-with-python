@@ -39,4 +39,10 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
+## Project history
+
+My work on industrial monitoring in 2016–2023 shaped how I teach the step from a probability estimate to a decision. For the 2026–2027 release, I prepared a Python exercise in which students weigh the cost of missing a fabric defect against the cost of inspecting a roll.
+
+— Kim Phuc Tran
+
 [Academic website](https://sites.google.com/view/kim-phuc-tran)  ·  [Python for Research](https://github.com/kimphuctran/python-for-research)
